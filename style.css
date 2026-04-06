@@ -1,0 +1,39 @@
+header{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    text-align: center;
+    background-color: crimson;
+    
+}
+
+main h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    color: crimson;
+}
+
+td{
+    border: 2px, solid black;
+    border-color: black;
+}
+
+table{
+    text-align: center;
+}
+
+main{
+    background-color: rgb(17, 17, 17);
+    color: aliceblue;
+}
+
+star{
+    color: yellow;
+
+}
+
+body{
+    background-color: black;
+}
